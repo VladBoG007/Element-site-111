@@ -1,0 +1,90 @@
+body{
+	background: #333;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	overflow: hidden;
+}
+button{
+	margin-left: 20px;
+	position: relative;
+	display: inline-block;
+	width: 125px;
+	height: 40px;
+	background-image: linear-gradient(90deg, #33ffbb, #31acff);
+	color: #151515;
+	border: none;
+	cursor: pointer;
+}
+button::before,
+button::after{
+	--size: calc(100% + 15px);
+	content: '';
+	position: absolute;
+	inset: 50% 0 0 50%;
+	translate: -50% -50%;
+	pointer-events: none;
+	transition: scale 0.35s;
+}
+button::before{
+	width: var(--size);
+	height: 100%;
+	border-top: 2px solid #fff;
+	border-bottom: 2px solid #fff;
+	scale: .25 1;
+}
+button::after{
+	width: 100%;
+	height: var(--size);
+	border-right: 2px solid #fff;
+	border-left: 2px solid #fff;
+	scale: 1 .25;
+}
+button:hover::before,
+button:hover::after{
+	opacity: 1;
+	scale: 1;
+	border-radius: 3px;
+}
+
+.btn{
+	position: relative;
+	display: inline-block;
+	width: 125px;
+	height: 40px;
+	background-image: linear-gradient(90deg, #33ffbb, #31acff);
+	color: #151515;
+	border: none;
+	cursor: pointer;
+}
+.btn::before,
+.btn::after{
+	--size2: 100%;
+	content: '';
+	position: absolute;
+	inset: 50% 0 0 50%;
+	translate: -50% -50%;
+	pointer-events: none;
+	transition: scale 0.35s;
+}
+.btn::before{
+	width: var(--size2);
+	height: 100%;
+	border-top: 2px solid #fff;
+	border-bottom: 2px solid #fff;
+	scale: .25 1;
+}
+.btn::after{
+	width: 100%;
+	height: var(--size2);
+	border-right: 2px solid #fff;
+	border-left: 2px solid #fff;
+	scale: 1 .25;
+}
+.btn:hover::before,
+.btn:hover::after{
+	opacity: 1;
+	scale: 1;
+	border-radius: 3px;
+}
